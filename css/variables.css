@@ -1,0 +1,46 @@
+:root{
+    /* variables colors*/
+    
+    --background-color: #121826;
+    --navbar-bg-color:#08090F;
+
+  /*text*/
+    --main-heading-text-color:#FFFFFF;
+    --profession-text-color:#f3b995;
+    --hero-intoroduction-text-color: #334155;
+    --text-color:#ffffff;
+
+    /*logo color*/
+    --logo-color:#f0ab9e;
+    --logo-span-My:#d18251;
+    --logo-span-fol:#e1976a;
+   
+
+    /*buttons*/
+    --resume-button:#4776F5;
+    --view-my-project:#00E5FF;
+    --download-cv:#93acb1e1;
+    --button-radius:50px;
+
+    /*variables spacing*/
+     --spacing-small:10px;
+     --spacing-medium:20px;
+     --spacing-large:40px;
+
+    
+    /*variables fonts*/
+    --font-size-one:16px;
+    --font-size-two:32px;
+    --font-weight-bold:bold;
+    --font-weight-bolder:bolder;
+    --font-weight-lighter:lighter;
+
+
+    /*reusable*/
+    --navbar-border-radius:15px;
+    --border-radius:10px;
+    --transtion-speed: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+
+    --text-decoration:none;
+    
+}

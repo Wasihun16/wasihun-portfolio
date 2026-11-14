@@ -1,0 +1,221 @@
+  
+.navbar {
+  background-color: var(--navbar-bg-color);
+    width: min(calc(100% - 32px), 1200px);
+    margin: 10px auto;
+    padding: 10px 16px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    color:var(--navbar-bg-color);
+     padding:var(--spacing-medium); 
+       
+}
+a{ 
+ text-decoration: none;
+  color:var(--text-color);
+  padding:var(--spacing-medium);
+   
+ 
+}
+.resume a{
+    list-style: none;
+}
+.resume{
+    background-color: var( --resume-button);
+    padding: var(--spacing-small);
+    border-radius:var(--border-radius);
+    margin-right: 15px;
+}
+.logo {
+    text-decoration:var(--text-decoration);
+    font-size:var(--font-size-two);
+    font-weight:var(--font-weight-bold);
+    color:var(--logo-color);
+
+}
+.span-My{
+    color:var(--logo-span-My);
+}
+.span-fol{
+    color:var(--logo-span-fol);
+}
+
+
+.hero-intro{
+    color: var(--hero-intoroduction-text-color);
+    font-size: var(--font-size-two);
+    font-weight: var(--font-weight-bold);
+     margin-top: 30px;
+
+}
+.hero-name{
+    font-size: var(--font-size-two);
+    font-weight: var(--font-weight-bolder);
+     margin-top: 30px;
+    
+}
+.hero-profession{
+    color: var(--profession-text-color);
+    font-size: var(--font-size-one);
+    font-weight: var(--font-weight-lighter);
+    margin-top: 30px;
+}
+.span-student{
+  color: #c8ccd0;
+   font-size: var(--font-size-one);
+    font-weight: var(--font-weight-lighter);
+    margin-top: 30px;
+}
+.viewMyProject-button{
+  padding:var(--spacing-small);
+  background-color:var(--view-my-project);
+  border-radius: var(--button-radius);
+
+}
+.cv-button{
+    padding:var(--spacing-small);
+    background-color:var(--download-cv);
+    border-radius:10px;
+    color: var(--text-color);
+
+}
+.viewMyProject-button,
+.cv-button {
+  display: inline-flex;
+  align-items: center;     
+  justify-content: center;  
+  gap:10px;                 
+  line-height: 1.6; 
+  margin-top: 50px;
+  margin-left: 10px;
+
+}
+
+
+.hero {
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+  
+  width: min(100% - 60px, 1200px);
+  padding:40px;
+  gap: 30px; 
+
+}
+
+.hero-content {
+  margin-left: 50px;
+  padding: 30px;
+   
+}
+
+.hero-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image img {
+  height: 350px;
+  width: auto;   
+  max-width: 100%;
+  display:inline-block;
+}
+
+.about,
+.projects,
+.contact{
+  display: block;
+  width: min(100% - 100px, 1100px);
+  text-align: center;
+  margin: 0 auto;
+  padding:80px 20px;
+   
+}
+.about h2,
+.projects h2,
+.contact h2{
+  font-size: var(--font-size-two);
+  font-weight: var(--font-weight-bold);
+  color: var(--profession-text-color);
+  text-align: center;
+  margin-bottom: 20px;
+
+
+}
+.about p{
+    max-width: 650px;
+    color:  #d1d5db;
+    margin: 0 auto;
+}
+.project-list{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:var(--spacing-large)
+    
+}
+
+.project-card {
+  position: relative;
+  z-index: 1;
+  background-color: #1a202c;
+  border: 1px solid #2d3748;
+  border-radius: 20px;
+  padding: 24px;
+  cursor: pointer;
+  transition:var(--transtion-speed);
+  padding-top:44px;
+}
+
+/* 1. Hover & Keyboard Focus: Card pops forward on the Z-axis */
+.project-card:hover,
+.project-card:focus-within {
+  z-index: 10; /* Brings this card in front of neighboring cards */
+  transform: translateY(-8px) scale(1.1); /* Lifts up and zooms slightly toward the user */
+  border-color: #c58863; /* Your warm portrait accent color */
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.65), 0 0 15px rgba(197, 136, 99, 0.2);
+}
+
+/* 2. Active Click: Card presses down slightly when clicked */
+.project-card:active {
+  transform: translateY(-2px) scale(0.99);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.5);
+}
+.badge {
+  position: absolute;
+  top: -11px;
+  right:6px;
+  background-color: rgba(197, 136, 99, 0.15);
+  color: #c58863;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.project-card h3 {
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  color: #a0aec0;
+  margin-bottom: 15px;
+}
+.contact .button {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 12px 28px;
+  background-color: #c58863;
+  color: #131720;
+  font-weight: 600;
+  border-radius: 8px;
+}

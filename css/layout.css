@@ -1,0 +1,141 @@
+/* header*/
+.site-header{
+    width: 100%;
+    background-color:var(--background-color);
+    
+}
+
+.about,
+.projects,
+.contact,
+.site-footer{
+padding: var(--spacing-large);
+    
+}
+
+.site-footer{
+    place-items: center;
+    padding: var(--spacing-large);
+    border-top: 1px solid #181f30;
+    color: #8e949c;
+    margin-top: 40px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Main page layout 
+.site-header {
+    width: 100%;
+    background-color: var(--navbar-color);
+    padding: 20px;
+}
+
+.navbar {
+    width: min(100%, 1200px);
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+.logo{
+    text-decoration:none;
+    color: var(--text-color);
+}
+.container {
+    width: min(100% - 40px, 1200px);
+    margin: auto;
+}
+
+.hero,
+.about,
+.projects,
+.contact {
+    padding: var(--spacing-large) 0;
+}
+
+.project-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-medium);
+}
+
+.site-footer {
+    background-color: var(--secondary-color);
+    color: white;
+    text-align: center;
+    padding: var(--spacing-medium);
+}
+*/
