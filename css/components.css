@@ -176,16 +176,14 @@ a{
   padding-top:44px;
 }
 
-/* 1. Hover & Keyboard Focus: Card pops forward on the Z-axis */
 .project-card:hover,
 .project-card:focus-within {
-  z-index: 10; /* Brings this card in front of neighboring cards */
-  transform: translateY(-8px) scale(1.1); /* Lifts up and zooms slightly toward the user */
-  border-color: #c58863; /* Your warm portrait accent color */
+  z-index: 10;
+  transform: translateY(-8px) scale(1.1); 
+  border-color: #c58863;
   box-shadow: 0 20px 35px rgba(0, 0, 0, 0.65), 0 0 15px rgba(197, 136, 99, 0.2);
 }
 
-/* 2. Active Click: Card presses down slightly when clicked */
 .project-card:active {
   transform: translateY(-2px) scale(0.99);
   box-shadow: 0 8px 15px rgba(0, 0, 0, 0.5);
